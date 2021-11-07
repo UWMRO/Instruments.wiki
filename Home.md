@@ -2,6 +2,7 @@ Welcome to the Instruments wiki!
 
 Connecting to Evora from arbitrary machines:
 # Python2.7
+? install libusb: sudo apt-get install libusb-dev
 - Install Driver
 
 ```
