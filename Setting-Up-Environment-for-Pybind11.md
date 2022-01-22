@@ -1,12 +1,15 @@
 1. Install Anaconda on your system [by following this link.](https://docs.anaconda.com/anaconda/install/index.html)
+
 2. Upon first use, you might see that your shell may already be in the `(base)` environment for conda. You can exit the env by issuing
 ```conda deactivate```
+
 3. Create a Conda environment and enter it:
 ```
 conda create --name uwmro_instruments python
 conda activate uwmro_instruments
 ```
 As of the date of writing this article, the version of python should be `Python 3.10.0`.
+
 4. Install these packages via Conda:
 ```
 conda install -c conda-forge libstdcxx-ng pybind11
