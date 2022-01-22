@@ -8,7 +8,8 @@
 conda create --name uwmro_instruments python
 conda activate uwmro_instruments
 ```
-As of 01/22/2022, the version of python should be `Python 3.10.0`.
+- The `python` after inputting the name of the environment is to ensure no other packages other than the default are installed.
+- As of 01/22/2022, the version of python should be `Python 3.10.0`.
 
 4. Install these packages via Conda:
 ```
