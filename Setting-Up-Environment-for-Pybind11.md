@@ -1,3 +1,4 @@
+## Steps
 1. Install Anaconda on your system [by following this link.](https://docs.anaconda.com/anaconda/install/index.html)
 
 2. Upon first use, you might see that your shell may already be in the `(base)` environment for conda. You can exit the env by issuing
