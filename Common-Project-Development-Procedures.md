@@ -22,6 +22,3 @@ conda install -c conda-forge libstdcxx-ng pybind11
 $ make clean
 $ make andor_wrapper
 ```
-
-# Read Next
-- Building the Pybind11 .so objects
