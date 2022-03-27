@@ -1,4 +1,4 @@
-## Steps
+# Setting up Development Environment for Pybind11
 1. Install Anaconda on your system [by following this link.](https://docs.anaconda.com/anaconda/install/index.html)
 
 2. Upon first use, you might see that your shell may already be in the `(base)` environment for conda. You can exit the env by issuing
@@ -16,6 +16,12 @@ conda activate uwmro_instruments
 ```
 conda install -c conda-forge libstdcxx-ng pybind11
 ```
+# Building the Pybind11 `.so` Objects
+1. Every time you would like to test changes made to `andor_wrapper.so`, issue the following shell commands:
+```
+$ make clean
+$ make andor_wrapper
+```
 
-## Read Next
+# Read Next
 - Building the Pybind11 .so objects
