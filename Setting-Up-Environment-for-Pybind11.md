@@ -15,3 +15,6 @@ conda activate uwmro_instruments
 ```
 conda install -c conda-forge libstdcxx-ng pybind11
 ```
+
+## Read Next
+- Building the Pybind11 .so objects
