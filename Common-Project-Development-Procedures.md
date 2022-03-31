@@ -6,7 +6,7 @@
 
 3. Create a Conda environment and enter it:
 ```
-conda create --name uwmro_instruments python
+conda create --name uwmro_instruments python=3.10.0
 conda activate uwmro_instruments
 ```
 - The `python` after inputting the name of the environment is to ensure no other packages other than the default are installed.
