@@ -19,7 +19,7 @@ conda activate uwmro_instruments
 conda install -c conda-forge libstdcxx-ng pybind11
 ```
 # Building the Pybind11 `.so` Objects
-1. Every time you would like to test changes made to `andor_wrapper.so`, issue the following shell commands:
+1. Every time you would like to test changes made to `andor_wrapper.cpp`, issue the following shell commands:
 ```
 $ make clean
 $ make andor_wrapper
