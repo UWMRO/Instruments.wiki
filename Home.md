@@ -1,12 +1,8 @@
-Welcome to the Instruments wiki!
+Welcome to the UWMRO/Instruments wiki!
 
-Connecting to Evora from arbitrary machines:
+# Quickstart for setting up Evora on Arbitrary Machines
 
-# Python 2.7
-? install libusb: sudo apt-get install libusb-dev
-- Install Driver
-
-# Python 3.10
+## Python 3.10
 1. Follow directions in [Common Project Development Procedures > Setting up Development Environment for Pybind11](https://github.com/UWMRO/Instruments/wiki/Common-Project-Development-Procedures#setting-up-development-environment-for-pybind11)
 
 2. Issue the following command to install the `evora` Python package:
@@ -24,6 +20,9 @@ $ python
 ```
 - `20002` translates to `DRV_SUCCESS` (good!)
 
+## Python 2.7
+? install libusb: sudo apt-get install libusb-dev
+- Install Driver
 
 ```
 Python 2.7
