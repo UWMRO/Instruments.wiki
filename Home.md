@@ -6,14 +6,6 @@ Connecting to Evora from arbitrary machines:
 ? install libusb: sudo apt-get install libusb-dev
 - Install Driver
 
-```
-Python 2.7
->>> from evora.evora import Evora
->>> from evora.andor import andor
->>> e = Evora()
->>> e.startup()
-```
-
 # Python 3.10
 1. Follow directions in [Common Project Development Procedures > Setting up Development Environment for Pybind11](https://github.com/UWMRO/Instruments/wiki/Common-Project-Development-Procedures#setting-up-development-environment-for-pybind11)
 
@@ -31,3 +23,12 @@ $ python
 20002
 ```
 - `20002` translates to `DRV_SUCCESS` (good!)
+
+
+```
+Python 2.7
+>>> from evora.evora import Evora
+>>> from evora.andor import andor
+>>> e = Evora()
+>>> e.startup()
+```
