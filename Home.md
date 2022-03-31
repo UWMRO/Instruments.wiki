@@ -1,6 +1,6 @@
 Welcome to the UWMRO/Instruments wiki!
 
-# Quickstart for setting up Evora on Arbitrary Machines
+# Quickstart for setting up Evora
 
 ## Python 3.10
 1. Follow directions in [Common Project Development Procedures > Setting up Development Environment for Pybind11](https://github.com/UWMRO/Instruments/wiki/Common-Project-Development-Procedures#setting-up-development-environment-for-pybind11)
