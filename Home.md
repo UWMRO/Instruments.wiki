@@ -12,5 +12,3 @@ Python 2.7
 >>> e = Evora()
 >>> e.startup()
 ```
-# Python3
-- will require recompiling driver
