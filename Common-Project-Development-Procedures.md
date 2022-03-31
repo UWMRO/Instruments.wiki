@@ -21,6 +21,7 @@ $ conda activate uwmro_instruments
 # Building the Pybind11 `.so` Objects
 1. Every time you would like to test changes made to `andor_wrapper.cpp`, issue the following shell commands:
 ```
+$ cd Instruments/evora/andor/
 $ make clean
 $ make andor_wrapper
 ```
