@@ -1,3 +1,5 @@
+**Disclaimer:** The following has only been tested on Linux systems.
+
 # Setting up Development Environment for Pybind11
 1. Install Anaconda on your system [by following this link.](https://docs.anaconda.com/anaconda/install/index.html)
 
