@@ -1,4 +1,4 @@
-Welcome to the UWMRO/Instruments wiki! We hope this resource helps make software development at UWMRO more accessible to all students. If you have any suggestions/questions, please contact us on the AUEG Slack (#software channel)!
+Welcome to the UWMRO/Instruments wiki! We hope this resource helps make software development at UWMRO more accessible to students. If you have any suggestions/questions, please contact us on the AUEG Slack (#software channel)!
 
 ## Getting Started
 
