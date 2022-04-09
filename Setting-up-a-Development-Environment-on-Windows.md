@@ -1,0 +1,30 @@
+Chances are, you are a Windows user. This is the guide to help you get situated.
+
+## Main Options
+A. Installing an **SSH Client** w/ **HuskyOnNet** (ex. PuTTY) to connect with Analysis. Analysis is the computer that the Andor camera is connected to. While this route gives access to testing with Andor directly, a user needs an account on Analysis itself. This may not be readily available.
+
+B. Installing the Windows Subsystem for Linux (WSL). This route is the route that will be covered in this page. WSL allows quick access to a Linux environment if you are a Windows User.
+
+## Installing WSL
+- More information available on this [guide provided by Microsoft Docs.](https://docs.microsoft.com/en-us/windows/wsl/install)
+
+1. In the Windows menu, search "Turn Windows features on or off." There will be a box to check that enables WSL. [More information](https://windowsloop.com/enable-wsl-windows-10-home/)
+
+2. Install Ubuntu WSL on the [Microsoft Store](https://www.microsoft.com/en-us/p/ubuntu/9pdxgncfsczv?activetab=pivot:overviewtab). You might wonder why there are multiple versions of WSL in the store. They are simply different flavors and releases of WSL. For consistency, select **Ubuntu by Canonical Group Limited** (NOT Ubuntu 20.04 LTS, 18.04, etc. Just **Ubuntu.**)
+
+3. Open up the Ubuntu WSL. A terminal/CLI should appear. 
+
+## Installing Anaconda
+
+1. Download the latest installer for [Anaconda](https://www.anaconda.com/products/distribution). Despite being on Windows, select the **Linux** "64-Bit (x86) Installer." The download should be a shell script (with an extension `.sh`), presumably in the `Downloads/` folder.
+
+2. In the Ubuntu WSL terminal, access the script by issuing the following command:
+```
+$ bash /mnt/c/Users/<USERNAME>/Downloads/<Anaconda-Script-Name>.sh
+```
+- The phrases in `<>` should be replaced with the actual names.
+
+3. Follow the prompts provided by the `.sh` script.
+
+4. You are now ready to follow this guide: 
+
