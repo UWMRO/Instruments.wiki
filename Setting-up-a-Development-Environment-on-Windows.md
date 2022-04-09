@@ -3,7 +3,7 @@ Chances are, you are a Windows user. This is the guide to help you get situated.
 ## Main Options
 A. Installing an **SSH Client** w/ **HuskyOnNet** (ex. PuTTY) to connect with Analysis. Analysis is the computer that the Andor camera is connected to. While this route gives access to testing with Andor directly, a user needs an account on Analysis itself. This may not be readily available. However, contact AUEG for setting up an SSH client if you are interested regardless.
 
-B. Installing the Windows Subsystem for Linux (WSL). This route is the route that will be covered in this page. WSL allows quick access to a Linux environment if you are a Windows User.
+B. Installing the Windows Subsystem for Linux (WSL). This route is the route that will be covered in this page. WSL allows quick access to a Linux environment if you are a Windows User. However, the main downside is that you will lack access to readily-available testing with the Andor Camera.
 
 ## Installing WSL
 - More information available on this [guide provided by Microsoft Docs.](https://docs.microsoft.com/en-us/windows/wsl/install)
