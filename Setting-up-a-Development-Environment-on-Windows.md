@@ -8,7 +8,7 @@ B. Installing the Windows Subsystem for Linux (WSL). This route is the route tha
 ## Installing WSL
 - More information available on this [guide provided by Microsoft Docs.](https://docs.microsoft.com/en-us/windows/wsl/install)
 
-1. In the Windows menu, search "Turn Windows features on or off." There will be a box to check that enables WSL. [More information](https://windowsloop.com/enable-wsl-windows-10-home/)
+1. In the Windows menu, search "Turn Windows features on or off." There will be a box to check that enables WSL. After turning on the option, Windows will ask you to restart. [More information](https://windowsloop.com/enable-wsl-windows-10-home/)
 
 2. Install Ubuntu WSL on the [Microsoft Store](https://www.microsoft.com/en-us/p/ubuntu/9pdxgncfsczv?activetab=pivot:overviewtab). You might wonder why there are multiple versions of WSL in the store. They are simply different flavors and releases of WSL. For consistency, select **Ubuntu by Canonical Group Limited** (NOT Ubuntu 20.04 LTS, 18.04, etc. Just **Ubuntu.**)
 
