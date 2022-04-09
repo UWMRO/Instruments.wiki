@@ -18,6 +18,12 @@ $ conda activate uwmro_instruments
 ```
 (uwmro_instruments) $ conda install -c conda-forge libstdcxx-ng pybind11 numpy 
 ```
+
+5. For copyright reasons, the SDK for the Andor Camera is not publicly available. However, if you were to have the software, to install the software dependencies on your system, open the repo folder and run
+```
+$ sudo ./install_andor
+```
+
 # Building the Pybind11 `.so` Objects
 1. Every time you would like to test changes made to `andor_wrapper.cpp`, or **you are building for the first time since cloning the repo,** issue the following shell commands:
 ```
