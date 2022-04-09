@@ -14,11 +14,17 @@ B. Installing the Windows Subsystem for Linux (WSL). This route is the route tha
 
 3. Open up the Ubuntu WSL. A terminal/CLI should appear. 
 
+4. Run the following commands. These update the repositories that Ubuntu pulls from + install relevant dependencies for developing:
+```
+$ sudo apt-get update
+$ sudo apt-get install make g++
+```
+
 ## Installing Anaconda
 
 1. Download the latest installer for [Anaconda](https://www.anaconda.com/products/distribution). Despite being on Windows, select the **Linux** "64-Bit (x86) Installer." The download should be a shell script (with an extension `.sh`), presumably in the `Downloads/` folder.
 
-2. In the Ubuntu WSL terminal, access the script by issuing the following command:
+2. In the Ubuntu WSL terminal, access the script by issuing the following command: 
 ```
 $ bash /mnt/c/Users/<USERNAME>/Downloads/<Anaconda-Script-Name>.sh
 ```
@@ -26,5 +32,5 @@ $ bash /mnt/c/Users/<USERNAME>/Downloads/<Anaconda-Script-Name>.sh
 
 3. Follow the prompts provided by the `.sh` script.
 
-4. You are now ready to follow this guide: 
+4. You are now ready to follow this guide: [Setting up Development Environment for Pybind11](https://github.com/UWMRO/Instruments/wiki/Common-Project-Development-Procedures#setting-up-development-environment-for-pybind11)
 
