@@ -1,6 +1,4 @@
-# Quickstart for setting up Evora
-
-## Python 3.10
+# Python 3.10
 1. Follow directions in [Common Project Development Procedures](https://github.com/UWMRO/Instruments/wiki/Common-Project-Development-Procedures)
 
 2. Issue the following command to install the `evora` Python package:
@@ -18,7 +16,7 @@ $ python
 ```
 - `20002` translates to `DRV_SUCCESS` (good!)
 
-## Python 2.7
+# Python 2.7 (Deprecated)
 ? install libusb: sudo apt-get install libusb-dev
 - Install Driver
 
