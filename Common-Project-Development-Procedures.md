@@ -16,7 +16,7 @@ $ conda activate uwmro_instruments
 
 4. Install these packages via Conda:
 ```
-(uwmro_instruments) $ conda install -c conda-forge libstdcxx-ng pybind11 numpy 
+(uwmro_instruments) $ conda install -c conda-forge libstdcxx-ng pybind11 numpy pytest astropy
 ```
 
 5. For copyright reasons, the SDK for the Andor Camera is not publicly available. However, if you were to have the software, to install the software dependencies on your system, open the repo folder and run
