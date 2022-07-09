@@ -21,7 +21,7 @@ $ conda activate uwmro_instruments
 ```
 See the [Conda Cheat Sheet](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf).
 
-4b. Alternatively, install these packages via Conda:
+4b. **Alternatively**, install these packages via Conda:
 ```
 (uwmro_instruments) $ conda install -c conda-forge libstdcxx-ng pybind11 numpy pytest astropy
 ```
