@@ -26,7 +26,7 @@ See the [Conda Cheat Sheet](https://docs.conda.io/projects/conda/en/4.6.0/_downl
 (uwmro_instruments) $ conda install -c conda-forge libstdcxx-ng pybind11 numpy pytest astropy
 ```
 
-5. For copyright reasons, the SDK for the Andor Camera is not publicly available. However, if you were to have the software, to install the software dependencies on your system, open the repo folder and run
+5. For copyright reasons, the SDK for the Andor Camera is not publicly available. However, if you were to have the software, to install the software dependencies on your system, open the folder for the software and run
 ```
 $ sudo ./install_andor
 ```
