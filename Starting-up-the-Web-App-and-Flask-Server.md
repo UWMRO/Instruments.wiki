@@ -15,7 +15,9 @@ This should open a browser window with the web-app in the desired port. Port 300
 
 ### Step 3:
 In the second terminal, run the following:
-> `python app.py`
+
+    python app.py
+
 This opens the Flask server, to be called whenever the web-app queries it.
 
 
