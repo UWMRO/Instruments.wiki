@@ -1,4 +1,4 @@
-# Starting up the Web-App and Flask Server
+# Starting up the Web App and Flask Server
 
 After setting up your development environment, please follow these steps to open the app for development/use.
 
