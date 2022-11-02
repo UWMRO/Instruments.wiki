@@ -17,6 +17,7 @@ This should open a browser window with the web-app in the desired port. Port 300
 In the second terminal, run the following:
 
     conda activate uwmro_instruments
+    cd server
     python app.py
 
 This opens the Flask server, to be called whenever the web-app queries it.
