@@ -6,7 +6,7 @@ After setting up your development environment, please follow these steps to open
 Open two terminals for use.
 
 ### Step 2
-In the first terminal, run the following commands (assuming you are in the web-app branch):
+In the first terminal, run the following commands:
 
     cd uwmro-client
     npm start --port 3001
