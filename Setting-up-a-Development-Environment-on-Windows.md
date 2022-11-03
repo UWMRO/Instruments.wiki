@@ -19,6 +19,9 @@ B. Installing the Windows Subsystem for Linux (WSL). This route is the route tha
 $ sudo apt-get update
 $ sudo apt-get install make g++
 ```
+5. Follow this guide from Microsoft Docs(https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl#install-nvm-nodejs-and-npm) to install nvm, node.js, and npm into your WSL environment.
+
+6. Follow the next guide(https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl#install-visual-studio-code) to install and configure VS Code for use with the WSL environment. We also recommend picking up the extensions in the guide, as well as the Python extension. 
 
 ## Installing Anaconda
 
