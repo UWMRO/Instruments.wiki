@@ -21,7 +21,7 @@ $ sudo apt-get install make g++
 ```
 5. Follow this [guide from Microsoft Docs](https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl#install-nvm-nodejs-and-npm) to install nvm, node.js, and npm into your WSL environment.
 
-6. Follow the [next guide](https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl#install-visual-studio-code) to install and configure VS Code for use with the WSL environment. We also recommend picking up the WSL extension for VS Code in the guide, as well as the Python extension. The VS Code extension allows you to run VS Code with the Ubuntu WSL environment we set up by clicking on the green bottom left button in the VS Code window.
+6. Follow the [next guide](https://learn.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-wsl#install-visual-studio-code) to install and configure VS Code for use with the WSL environment. We also recommend picking up the WSL extension for VS Code in the guide, as well as the Python extension. The WSL extension allows you to run VS Code with the Ubuntu WSL environment we set up by clicking on the green bottom left button in the VS Code window.
 
 ## Installing Anaconda
 
