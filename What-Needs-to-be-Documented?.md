@@ -6,6 +6,7 @@ As more pages are added to the wiki, sorting will become a thing lol
 - Using `evora` as a python package
 - Flask server
 - React.js/uwmro-client
+- Concurrency and adding requests to a queue (Andor blocks commands to change TEC temperature when taking an exposure for example)
 
 ## Medium Priority
 - Pybind11 wrapper (do before Matt leaves lol)
