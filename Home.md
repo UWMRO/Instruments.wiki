@@ -5,3 +5,7 @@ Welcome to the UWMRO/Instruments wiki! We hope this resource helps make software
 1. [Setting up a Development Environment on Windows](https://github.com/UWMRO/Instruments/wiki/Setting-up-a-Development-Environment-on-Windows)
 2. [Common Project Development Procedures](https://github.com/UWMRO/Instruments/wiki/Common-Project-Development-Procedures)
 3. [Evora Quickstart](https://github.com/UWMRO/Instruments/wiki/Evora-Quickstart)
+
+## Project Items
+- [Project Roadmap]
+- [What Needs to be Documented?]
