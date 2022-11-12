@@ -7,5 +7,5 @@ Welcome to the UWMRO/Instruments wiki! We hope this resource helps make software
 3. [Evora Quickstart](https://github.com/UWMRO/Instruments/wiki/Evora-Quickstart)
 
 ## Project Items
-- [Project Roadmap]
+- [Vision for Future Projects](https://github.com/UWMRO/Instruments/wiki/Vision-for-Future-Projects)
 - [What Needs to be Documented?]
