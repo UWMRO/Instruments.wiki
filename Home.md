@@ -8,4 +8,4 @@ Welcome to the UWMRO/Instruments wiki! We hope this resource helps make software
 
 ## Project Items
 - [Vision for Future Projects](https://github.com/UWMRO/Instruments/wiki/Vision-for-Future-Projects)
-- [What Needs to be Documented?](https://github.com/UWMRO/Instruments/wiki/What-Needs-to-be-Documented)
+- [What Needs to be Documented?](https://github.com/UWMRO/Instruments/wiki/What-Needs-to-be-Documented%3F)
