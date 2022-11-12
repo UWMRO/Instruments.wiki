@@ -6,3 +6,4 @@
 ## Long-Term
 - Camera database for archiving and searching
 - Astrometry.net positioning
+- Docker Images
