@@ -1,6 +1,7 @@
 ## High Priority
 - A more detailed guide on how to setup a development environment on Windows (using WSL)
 - Directory Overview
+- Using `evora` as a python package
 - Flask server
 - React.js/uwmro-client
 
