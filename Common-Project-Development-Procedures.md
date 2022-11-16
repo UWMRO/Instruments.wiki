@@ -14,14 +14,7 @@ $ conda activate uwmro_instruments
 - The `python` after inputting the name of the environment is to ensure no other packages other than the default are installed.
 - As of 01/22/2022, the version of python should be `Python 3.10.0`.
 
-4a. Make sure you are in the `Instruments/` root directory, and issue these commands to install the packages in the environment:
-```
-(uwmro_instruments) $ cd Instruments/
-(uwmro_instruments) $ conda env create --file conda-requirements.txt
-```
-See the [Conda Cheat Sheet](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf).
-
-4b. **Alternatively**, install these packages via Conda (with `uwmro_instruments` activated):
+4. Install these packages via Conda (with `uwmro_instruments` activated):
 ```
 (uwmro_instruments) $ conda install -c conda-forge libstdcxx-ng pybind11 numpy pytest astropy pillow
 ```
