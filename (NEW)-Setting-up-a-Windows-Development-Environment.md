@@ -1,0 +1,11 @@
+## 1. Overview
+- **Just to keep things straightforward, let's not use Ubuntu WSL (for now).** Sorry for the confusion
+
+## 2. Things you need to download (go down the list one by one)
+- [Git for Windows](https://gitforwindows.org/) is for managing the files and changes that **happen on your computer.**
+- [GitHub CLI](https://cli.github.com/). Not to be confused with Git for Windows. This helps you connect with your GitHub account and the code you have online.
+- [VSCode](https://code.visualstudio.com/) is a text editor. If you use another editor, feel free to use (just that it will be easier to be on the same page with VSCode)
+- [Conda for Windows](https://conda.io/projects/conda/en/latest/user-guide/install/windows.html) is a platform for using Python and related libraries and tools. Useful for astronomy!
+
+## 3. Using Windows PowerShell (or other Command Line Interfaces, CLIs)
+- When opening a CLI, make sure to right-click and select "Run as Administrator." This will help you get pass asking for permission when installing things.
