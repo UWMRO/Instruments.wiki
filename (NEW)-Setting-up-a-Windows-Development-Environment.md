@@ -9,3 +9,18 @@
 
 ## 3. Using Windows PowerShell (or other Command Line Interfaces, CLIs)
 - When opening a CLI, make sure to right-click and select "Run as Administrator." This will help you get pass asking for permission when installing things.
+
+## 4. Setting up GitHub CLI
+i. Issue the command on Windows PowerShell
+```
+gh auth login
+```
+ii. Pick "Github.com"
+iii. Pick "HTTPS"
+iv. Pick "Y" (yes)
+v. Pick "Login with a web browser"
+vi. Copy-and-paste the code they give you in the prompt. Press Enter to open a webpage (the place to paste the code)
+
+## 5. Did you fork UWMRO/Instruments?
+- One the top right corner of this webpage, there will be a button that allows you to fork this repo.
+- There is a checkbox that asks to fork only the `main` branch. **Uncheck that box.**
