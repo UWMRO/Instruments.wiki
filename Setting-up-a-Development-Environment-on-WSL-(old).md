@@ -1,4 +1,4 @@
-Chances are, you are a Windows user. This is the guide to help you get situated.
+Chances are, you are a Windows user who is looking to use a Linux command line for development. This is the guide to help you get situated.
 
 ## Main Options
 A. Installing an **SSH Client** w/ **HuskyOnNet** (ex. PuTTY) to connect with Analysis. Analysis is the computer that the Andor camera is connected to. While this route gives access to testing with Andor directly, a user needs an account on Analysis itself. This may not be readily available. However, contact AUEG for setting up an SSH client if you are interested regardless.
